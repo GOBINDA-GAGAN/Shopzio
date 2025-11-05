@@ -1,11 +1,24 @@
-import React from 'react'
-
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import AdminLoginPage from "./pages/Admin/AdminLoginPage";
+import NotFoundPage from "./pages/NotFoundPage";
+import LoginPage from "./pages/LoginPage";
+import AdminRegisterPage from "./pages/Admin/AdminRegisterPage";
 const App = () => {
   return (
-    <div className=' bg-red-500'>
-      Client page
-    </div>
-  )
-}
+    <BrowserRouter>
+      <Routes>
+        {/* // Admin Route */}
+        <Route path="/admin">
+          <Route path="login" element={<AdminLoginPage />} />
+          <Route path="register" element={<AdminRegisterPage />} />
+        </Route>
 
-export default App
+        <Route path="/login" element={<LoginPage />} />
+
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+    </BrowserRouter>
+  );
+};
+
+export default App;

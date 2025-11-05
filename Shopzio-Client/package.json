@@ -1,5 +1,5 @@
 {
-  "name": "beatbox-client",
+  "name": "Shopzio",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.16",
+    "animate.css": "^4.1.1",
+    "antd": "^5.28.0",
     "axios": "^1.13.1",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
