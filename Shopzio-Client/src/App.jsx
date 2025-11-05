@@ -3,6 +3,7 @@ import AdminLoginPage from "./pages/Admin/AdminLoginPage";
 import NotFoundPage from "./pages/NotFoundPage";
 import LoginPage from "./pages/LoginPage";
 import AdminRegisterPage from "./pages/Admin/AdminRegisterPage";
+import Dashboard from "./pages/Admin/Dashboard";
 const App = () => {
   return (
     <BrowserRouter>
@@ -11,6 +12,7 @@ const App = () => {
         <Route path="/admin">
           <Route path="login" element={<AdminLoginPage />} />
           <Route path="register" element={<AdminRegisterPage />} />
+          <Route path="dashboard" element={<Dashboard />} />
         </Route>
 
         <Route path="/login" element={<LoginPage />} />

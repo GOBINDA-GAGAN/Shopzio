@@ -50,7 +50,8 @@ const AdminLoginPage = () => {
             <FaEnvelope className="absolute left-3 top-3.5 text-gray-400 w-5 h-5" />
             <input
               onChange={handleChange}
-                 value={formData.email}
+              value={formData.email}
+              required
               type="email"
               name="email"
               placeholder="Email"

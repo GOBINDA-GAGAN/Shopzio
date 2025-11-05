@@ -129,7 +129,7 @@ const AdminRegisterPage = () => {
           {/* Register Button */}
           <button
             type="submit"
-            className="w-full bg-black text-white py-2.5 rounded-lg font-medium hover:bg-gray-800 transition"
+            className="w-full bg-black text-white py-2.5 rounded-lg font-medium hover:bg-gray-800 mt-2 transition"
           >
             Register
           </button>
